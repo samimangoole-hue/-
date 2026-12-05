@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SΛMI TERMINAL</title>
+<style>
+body {
+  background: #020805;
+  color: #00ff66;
+  font-family: monospace;
+  text-align: center;
+  padding: 40px 15px;
+}
+h1 {
+  text-shadow: 0 0 15px #00ff66;
+  font-size: 35px;
+}
+.box {
+  border: 1px solid #00ff66;
+  padding: 25px;
+  max-width: 400px;
+  margin: 35px auto;
+  box-shadow: 0 0 15px #00ff6644;
+}
+button {
+  background: #00ff66;
+  color: black;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<h1>SΛMI</h1>
+<p>WELCOME TO MY TERMINAL</p>
+
+<div class="box">
+<p id="message">SYSTEM ONLINE...</p>
+<button onclick="document.getElementById('message').innerText='ACCESS GRANTED'">
+ENTER
+</button>
+</div>
+
+<p>SECURE WEB EXPERIENCE</p>
+
+</body>
+</html>
